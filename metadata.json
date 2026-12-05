@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCraft",
+  "description": "Jogo voxel 3D em WebGL2 puro com Greedy Meshing, Ambient Occlusion, TEXTURE_2D_ARRAY, Frustum Culling e Raycasting DDA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
